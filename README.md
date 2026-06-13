@@ -8,7 +8,7 @@ Currently interested in cybersecurity, cryptography, and machine learning
 
 - **Languages:** Python, Java, C, C++
 - **Design:** Canva, Figma
-- **Other:** Git, VS Code, IntelliJ
+- **Other:** LaTeX, Git, VS Code, IntelliJ
 
 ## Fun Facts
 
